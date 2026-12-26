@@ -1,0 +1,12 @@
+{
+	"notes": "Première version publiée.",
+	"packages": {
+		"Windows": {
+			"file": "BattleRoyale.exe",
+			"sha256": "048411251f3cd87fb796078af20e18934e8c9e14c689cc1ce1fb91d4e479e5dd",
+			"size": 52329044,
+			"url": "https://brume-nordique.github.io/BattleRoyale-Windows.zip"
+		}
+	},
+	"version": "0.4.0"
+}

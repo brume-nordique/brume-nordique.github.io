@@ -6,45 +6,46 @@
 <meta property="og:description" content="Cinquante combattants, une île tirée au sort, un château. Gratuit, pour Windows, Mac et Linux.">
 <meta property="og:image" content="https://brume-nordique.github.io/img/hero.jpg">
 <meta property="og:url" content="https://brume-nordique.github.io/">
+<meta name="theme-color" content="#0f2b3a">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="img/icone.svg" type="image/svg+xml">
 <link rel="icon" href="img/icone-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="img/icone-256.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa+One&family=Open+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Open+Sans:wght@400;600;700&display=swap">
 <style>
-:root{color-scheme:light;--sea:#123a56;--deep:#0c2538;--sand:#f2dfae;--gold:#ffcb45;--roof:#b8432f;--ink:#152433;--cut:polygon(14px 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px),0 14px)}
+:root{color-scheme:light;--sea:#0f2b3a;--deep:#081a26;--sand:#e6eef0;--gold:#8fe3d6;--roof:#2f6f80;--ink:#122630;--round:18px}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;background:var(--sand);color:var(--ink);font:17px/1.55 "Open Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Changa One","Arial Black",sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
 h2{font-size:clamp(32px,4.4vw,50px)}h3{font-size:25px}
 p{margin:0;max-width:62ch}a{color:inherit}img{display:block;width:100%}
 .in{max-width:1240px;margin:auto}
 section,footer{padding:clamp(44px,6vw,88px) max(5vw,16px)}
-header{position:relative;min-height:min(92vh,860px);display:flex;flex-direction:column;color:#fff;background:#2c5877 url(img/hero.jpg) 60% 50%/cover;padding:18px max(5vw,16px) 40px}
-header::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0c2538e6,#0c253899 42%,#0c253800 68%)}
+header{position:relative;min-height:min(92vh,860px);display:flex;flex-direction:column;color:#fff;background:#5f7f8c url(img/hero.jpg) 60% 50%/cover;padding:18px max(5vw,16px) 90px}
+header::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--sand),#e6eef000 24%),linear-gradient(180deg,#081a26cc,#081a2600 45%),linear-gradient(90deg,#081a26d9,#081a2699 40%,#081a2600 66%)}
 header>*{position:relative;width:100%}
-nav{text-shadow:0 1px 5px #0c2538;display:flex;flex-wrap:wrap;gap:4px 24px;font-weight:600}nav a{text-decoration:none;padding:10px 0}nav a:hover,#lang:hover{text-decoration:underline}#lang{margin-left:auto;background:none;border:0;border-bottom:2px solid var(--gold);color:inherit;font:inherit;padding:10px 0 6px;min-height:44px;cursor:pointer}
-.logo{display:block;width:max-content!important;margin:0 0 6px -12px}.logo img{height:72px;width:auto;filter:drop-shadow(0 1px 5px #0c2538)}.mark{height:96px;width:auto;margin:10px 0 0 -16px}
+nav{text-shadow:0 1px 5px #081a26;display:flex;flex-wrap:wrap;gap:4px 24px;font-weight:600}nav a{text-decoration:none;padding:10px 0}nav a:hover,#lang:hover{text-decoration:underline}#lang{margin-left:auto;background:none;border:0;border-bottom:2px solid var(--gold);color:inherit;font:inherit;padding:10px 0 6px;min-height:44px;cursor:pointer}
+.logo{display:block;width:max-content!important;margin:0 0 6px -12px}.logo img{height:72px;width:auto;filter:drop-shadow(0 1px 5px #081a26)}.mark{height:96px;width:auto;margin:10px 0 0 -16px}
 .hero{margin-block:auto;display:grid;gap:22px;justify-items:start}
-h1{font-size:clamp(42px,7.4vw,92px);text-shadow:0 5px 0 #0c2538aa}h1 span{display:block;font-size:.62em}
+h1{font-size:clamp(42px,7.4vw,92px);letter-spacing:.01em;text-shadow:0 2px 14px #081a26cc}h1 span{display:block;font-size:.62em}
 .hero p{font-size:19px;max-width:40ch}
 .get{font-size:27px}
 .gets{display:flex;flex-wrap:wrap;gap:12px}
 .gets .btn{min-width:172px;text-align:center}
-.btn{clip-path:var(--cut);background:var(--gold);color:#231a05;font-weight:700;text-decoration:none;padding:14px 28px;min-height:48px;display:inline-block;line-height:1.25;border:0;font:700 19px/1.25 "Open Sans",sans-serif;cursor:pointer}
+.btn{border-radius:99px;background:var(--gold);color:#08222b;font-weight:700;text-decoration:none;padding:14px 28px;min-height:48px;display:inline-block;line-height:1.25;border:0;font:700 19px/1.25 "Open Sans",sans-serif;cursor:pointer}
 .btn small{display:block;font-size:14px;font-weight:600}
-.btn:hover{filter:brightness(1.08)}:focus-visible{outline:3px solid var(--roof);outline-offset:3px}
+.btn:hover{filter:brightness(1.08)}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .play{background:var(--sea);color:#fff}
 .play .in{display:grid;gap:clamp(28px,4vw,56px)}
-.film{display:grid;gap:20px}.film video{display:block;width:100%;height:auto;background:#000}
+.film{display:grid;gap:20px}.film video{display:block;border-radius:var(--round);width:100%;height:auto;background:#000}
 .step{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(18px,3.4vw,48px);align-items:center}
-.step:nth-child(odd){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.step:nth-child(odd) img{order:2}.step img{clip-path:var(--cut);aspect-ratio:16/9;object-fit:cover}
+.step:nth-child(odd){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.step:nth-child(odd) img{order:2}.step img{border-radius:var(--round);aspect-ratio:16/9;object-fit:cover}
 .step h3{font-size:clamp(28px,3.4vw,40px);color:var(--gold);margin-bottom:10px}
 .friends .in,.cfg .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px)}
 ol{margin:0;padding:0;list-style:none;display:grid;gap:14px;counter-reset:n}
-ol li{counter-increment:n;background:#fff8e2;clip-path:var(--cut);padding:18px 22px 18px 76px;position:relative}
-ol li::before{content:counter(n);position:absolute;left:24px;top:8px;font:46px/1.1 "Changa One",sans-serif;color:var(--roof)}
+ol li{counter-increment:n;background:#fff;border-radius:var(--round);padding:18px 22px 18px 76px;position:relative}
+ol li::before{content:counter(n);position:absolute;left:24px;top:8px;font:46px/1.1 Marcellus,serif;color:var(--roof)}
 li b{display:block}
 .cfg{background:var(--roof);color:#fff}
 dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);border-top:2px solid #ffffff66}
@@ -55,8 +56,9 @@ dt,dd{margin:0;padding:12px 0;border-bottom:1px solid #ffffff40}dt{font-weight:7
 .news li{border-top:4px solid var(--roof);padding-top:12px}
 footer{background:var(--deep);color:#dbe6ee}footer .in{display:grid;gap:18px}footer h2{color:#fff}
 .note{font-size:15px;opacity:.85}
-@media(max-width:760px){#lang{position:absolute;top:-66px;right:0}.step,.step:nth-child(odd),.friends .in,.cfg .in{grid-template-columns:minmax(0,1fr)}.step:nth-child(odd) img{order:0}header{background-position:80% 50%}header::before{background:linear-gradient(0deg,#0c253833,#0c2538d9 45%,#0c2538cc)}.btn{flex:1 1 100%;text-align:center}}
+@media(max-width:760px){#lang{position:absolute;top:-66px;right:0}.step,.step:nth-child(odd),.friends .in,.cfg .in{grid-template-columns:minmax(0,1fr)}.step:nth-child(odd) img{order:0}header{background-position:80% 50%}header::before{background:linear-gradient(0deg,var(--sand),#e6eef000 12%),linear-gradient(0deg,#081a2666,#081a26d9 45%,#081a26d9)}.btn{flex:1 1 100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.friends :focus-visible,.news :focus-visible{outline-color:var(--roof)}
 </style></head><body>
 <header id="haut">
 <a class="logo" href="#haut"><img src="img/logo.svg" width="934" height="300" alt="Brume Nordique"></a>

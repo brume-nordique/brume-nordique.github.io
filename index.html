@@ -18,17 +18,18 @@ h2{font-size:clamp(32px,4.4vw,50px)}h3{font-size:25px}
 p{margin:0;max-width:62ch}a{color:inherit}img{display:block;width:100%}
 .in{max-width:1240px;margin:auto}
 section,footer{padding:clamp(44px,6vw,88px) max(5vw,16px)}
-header{position:relative;min-height:min(92vh,860px);display:flex;flex-direction:column;color:#fff;background:#2c5877 url(img/hero.jpg) 72% 50%/cover;padding:18px max(5vw,16px) 40px}
+header{position:relative;min-height:min(92vh,860px);display:flex;flex-direction:column;color:#fff;background:#2c5877 url(img/hero.jpg) 60% 50%/cover;padding:18px max(5vw,16px) 40px}
 header::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0c2538e6,#0c253899 42%,#0c253800 68%)}
 header>*{position:relative;width:100%}
-nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-weight:600}nav a{text-decoration:none;padding:10px 0}nav a:hover,#lang:hover{text-decoration:underline}#lang{margin-left:auto;background:none;border:0;border-bottom:2px solid var(--gold);color:inherit;font:inherit;padding:10px 0 6px;min-height:44px;cursor:pointer}
+nav{text-shadow:0 1px 5px #0c2538;display:flex;flex-wrap:wrap;gap:4px 24px;font-weight:600}nav a{text-decoration:none;padding:10px 0}nav a:hover,#lang:hover{text-decoration:underline}#lang{margin-left:auto;background:none;border:0;border-bottom:2px solid var(--gold);color:inherit;font:inherit;padding:10px 0 6px;min-height:44px;cursor:pointer}
 .hero{margin-block:auto;display:grid;gap:22px;justify-items:start}
 h1{font-size:clamp(42px,7.4vw,92px);text-shadow:0 5px 0 #0c2538aa}h1 span{display:block;font-size:.62em}
 .hero p{font-size:19px;max-width:40ch}
+.get{font-size:27px}
 .gets{display:flex;flex-wrap:wrap;gap:12px}
+.gets .btn{min-width:172px;text-align:center}
 .btn{clip-path:var(--cut);background:var(--gold);color:#231a05;font-weight:700;text-decoration:none;padding:14px 28px;min-height:48px;display:inline-block;line-height:1.25;border:0;font:700 19px/1.25 "Open Sans",sans-serif;cursor:pointer}
 .btn small{display:block;font-size:14px;font-weight:600}
-.btn.alt{background:#e8eef2;color:#2b4152}
 .btn:hover{filter:brightness(1.08)}:focus-visible{outline:3px solid var(--roof);outline-offset:3px}
 .play{background:var(--sea);color:#fff}
 .play .in{display:grid;gap:clamp(28px,4vw,56px)}
@@ -49,7 +50,7 @@ dt,dd{margin:0;padding:12px 0;border-bottom:1px solid #ffffff40}dt{font-weight:7
 .news li{border-top:4px solid var(--roof);padding-top:12px}
 footer{background:var(--deep);color:#dbe6ee}footer .in{display:grid;gap:18px}footer h2{color:#fff}
 .note{font-size:15px;opacity:.85}
-@media(max-width:760px){.step,.step:nth-child(odd),.friends .in,.cfg .in{grid-template-columns:minmax(0,1fr)}.step:nth-child(odd) img{order:0}header{background-position:78% 50%}header::before{background:linear-gradient(0deg,#0c253833,#0c2538d9 45%,#0c2538cc)}.btn{flex:1 1 100%;text-align:center}}
+@media(max-width:760px){.step,.step:nth-child(odd),.friends .in,.cfg .in{grid-template-columns:minmax(0,1fr)}.step:nth-child(odd) img{order:0}header{background-position:80% 50%}header::before{background:linear-gradient(0deg,#0c253833,#0c2538d9 45%,#0c2538cc)}.btn{flex:1 1 100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header id="haut">
@@ -57,10 +58,11 @@ footer{background:var(--deep);color:#dbe6ee}footer .in{display:grid;gap:18px}foo
 <div class="hero">
 <h1 data-t="h1">Battle royale <span>sur l'île</span></h1>
 <p data-t="p1">Cinquante combattants débarquent sur les plages. La brume avance, le château reste fermé. Il n'en restera qu'un, ou deux alliés.</p>
+<h2 class="get" data-t="get">Télécharger gratuitement</h2>
 <div class="gets">
-<a data-t="win" class="btn" href="BattleRoyale-Windows.zip">Télécharger pour Windows<small>Gratuit, environ 52 Mo</small></a>
-<a data-t="mac" class="btn alt" href="BattleRoyale-Mac.zip">Mac<small>Non signé, environ 74 Mo</small></a>
-<a data-t="lin" class="btn alt" href="BattleRoyale-Linux.zip">Linux<small>64 bits, environ 45 Mo</small></a>
+<a data-t="win" class="btn" href="BattleRoyale-Windows.zip">Windows<small>environ 52 Mo</small></a>
+<a data-t="mac" class="btn" href="BattleRoyale-Mac.zip">Mac<small>environ 74 Mo</small></a>
+<a data-t="lin" class="btn" href="BattleRoyale-Linux.zip">Linux<small>environ 45 Mo</small></a>
 </div>
 </div>
 </header>
@@ -88,18 +90,18 @@ footer{background:var(--deep);color:#dbe6ee}footer .in{display:grid;gap:18px}foo
 <section class="news" id="neuf"><div class="in">
 <h2 data-t="h8">Nouveautés</h2>
 <ul>
+<li data-t="n6"><h3>Arrivée en barque</h3>Choisissez votre plage avant de débarquer.</li>
 <li data-t="n1"><h3>En anglais aussi</h3>Le jeu entier se lit en français ou en anglais, au choix dans les options.</li>
 <li data-t="n2"><h3>Manette</h3>Branchez-la : le jeu la reconnaît et affiche ses boutons.</li>
 <li data-t="n3"><h3>Tutoriel de 2 minutes</h3>Six courtes leçons, facultatives, avant la première partie.</li>
-<li data-t="n4"><h3>Grottes</h3>Des passages et des antres d'araignées sous les montagnes.</li>
+<li data-t="n4"><h3>Grottes</h3>Des réseaux de tunnels à explorer, gardés par des gobelins et des araignées.</li>
 <li data-t="n5"><h3>Des habitants qui parlent</h3>Un charabia expressif, avec sous-titres.</li>
-<li data-t="n6"><h3>Rapport de bogue</h3>Un bouton dans le jeu pour nous l'envoyer.</li>
 </ul></div></section>
 </main>
 <footer id="bogue"><div class="in">
 <h2 data-t="h9">Un bogue ?</h2>
 <p data-t="p8">Dans le jeu : Options, « Signaler un bogue ». Décrivez ce qui s'est passé, relisez le rapport, puis « Envoyer ». Il ne contient ni votre nom ni votre adresse Internet, et rien ne part sans vous.</p>
-<p data-t="p9" class="note">Version d'essai : le jeu change souvent et garde un nom provisoire.</p>
+<p data-t="p9" class="note">Version d'essai : le jeu change souvent et garde un nom provisoire. Les photos montrent les graphismes de la prochaine version.</p>
 <p class="note">© 2026 Brume Nordique</p>
 </div></footer>
 <script>
@@ -113,9 +115,10 @@ const EN = {
 "bogue": "Report a bug",
 "h1": "Battle royale <span>on the island</span>",
 "p1": "Fifty fighters land on the beaches. The mist closes in, the castle stays shut. Only one will be left, or two allies.",
-"win": "Download for Windows<small>Free, about 52 MB</small>",
-"mac": "Mac<small>Unsigned, about 74 MB</small>",
-"lin": "Linux<small>64-bit, about 45 MB</small>",
+"get": "Download for free",
+"win": "Windows<small>about 52 MB</small>",
+"mac": "Mac<small>about 74 MB</small>",
+"lin": "Linux<small>about 45 MB</small>",
 "h2": "Loot before the others do",
 "p2": "Every match takes place on a randomly drawn island. Search houses, caves and chests, trade with merchants, or steal without the guards seeing you.",
 "h3": "Fight up close",
@@ -149,12 +152,12 @@ const EN = {
 "n1": "<h3>In English too</h3>The whole game can be read in French or English, chosen in the options.",
 "n2": "<h3>Gamepad</h3>Plug it in: the game recognises it and shows its buttons.",
 "n3": "<h3>2-minute tutorial</h3>Six short, optional lessons before your first match.",
-"n4": "<h3>Caves</h3>Passages and spider dens under the mountains.",
+"n4": "<h3>Caves</h3>Tunnel networks to explore, guarded by goblins and spiders.",
 "n5": "<h3>Villagers who talk</h3>Expressive gibberish, with subtitles.",
-"n6": "<h3>Bug report</h3>A button in the game to send it to us.",
+"n6": "<h3>Arrival by boat</h3>Choose your beach before you land.",
 "h9": "Found a bug?",
 "p8": "In the game: Options, “Report a bug”. Describe what happened, read the report over, then press “Send”. It contains neither your name nor your Internet address, and nothing is sent without you.",
-"p9": "Early version: the game changes often and its name is not final."
+"p9": "Early version: the game changes often and its name is not final. The pictures show the graphics of the next version."
 };
 const ALT = {"img/village.jpg": "A half-timbered village", "img/combat.jpg": "A duel in the game", "img/cheval.jpg": "A rider on the island", "img/chateau.jpg": "The castle at the centre of the island"};
 const texts = [...document.querySelectorAll('[data-t]')], pictures = [...document.querySelectorAll('main img')];

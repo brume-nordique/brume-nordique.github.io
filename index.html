@@ -7,6 +7,9 @@
 <meta property="og:image" content="https://brume-nordique.github.io/img/hero.jpg">
 <meta property="og:url" content="https://brume-nordique.github.io/">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="icon" href="img/icone-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/icone-256.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Changa+One&family=Open+Sans:wght@400;600;700&display=swap">
 <style>
 :root{color-scheme:light;--sea:#123a56;--deep:#0c2538;--sand:#f2dfae;--gold:#ffcb45;--roof:#b8432f;--ink:#152433;--cut:polygon(14px 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px),0 14px)}
@@ -22,6 +25,7 @@ header{position:relative;min-height:min(92vh,860px);display:flex;flex-direction:
 header::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0c2538e6,#0c253899 42%,#0c253800 68%)}
 header>*{position:relative;width:100%}
 nav{text-shadow:0 1px 5px #0c2538;display:flex;flex-wrap:wrap;gap:4px 24px;font-weight:600}nav a{text-decoration:none;padding:10px 0}nav a:hover,#lang:hover{text-decoration:underline}#lang{margin-left:auto;background:none;border:0;border-bottom:2px solid var(--gold);color:inherit;font:inherit;padding:10px 0 6px;min-height:44px;cursor:pointer}
+.logo{display:block;width:max-content!important;margin:0 0 6px -12px}.logo img{height:72px;width:auto;filter:drop-shadow(0 1px 5px #0c2538)}.mark{height:96px;width:auto;margin:10px 0 0 -16px}
 .hero{margin-block:auto;display:grid;gap:22px;justify-items:start}
 h1{font-size:clamp(42px,7.4vw,92px);text-shadow:0 5px 0 #0c2538aa}h1 span{display:block;font-size:.62em}
 .hero p{font-size:19px;max-width:40ch}
@@ -51,10 +55,11 @@ dt,dd{margin:0;padding:12px 0;border-bottom:1px solid #ffffff40}dt{font-weight:7
 .news li{border-top:4px solid var(--roof);padding-top:12px}
 footer{background:var(--deep);color:#dbe6ee}footer .in{display:grid;gap:18px}footer h2{color:#fff}
 .note{font-size:15px;opacity:.85}
-@media(max-width:760px){.step,.step:nth-child(odd),.friends .in,.cfg .in{grid-template-columns:minmax(0,1fr)}.step:nth-child(odd) img{order:0}header{background-position:80% 50%}header::before{background:linear-gradient(0deg,#0c253833,#0c2538d9 45%,#0c2538cc)}.btn{flex:1 1 100%;text-align:center}}
+@media(max-width:760px){#lang{position:absolute;top:-66px;right:0}.step,.step:nth-child(odd),.friends .in,.cfg .in{grid-template-columns:minmax(0,1fr)}.step:nth-child(odd) img{order:0}header{background-position:80% 50%}header::before{background:linear-gradient(0deg,#0c253833,#0c2538d9 45%,#0c2538cc)}.btn{flex:1 1 100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header id="haut">
+<a class="logo" href="#haut"><img src="img/logo.svg" width="934" height="300" alt="Brume Nordique"></a>
 <nav aria-label="Sections"><a data-t="jeu" href="#jeu">Le jeu</a><a data-t="amis" href="#amis">Entre amis</a><a data-t="pc" href="#pc">Configuration</a><a data-t="neuf" href="#neuf">Nouveautés</a><a data-t="bogue" href="#bogue">Signaler un bogue</a><button id="lang" type="button" lang="en">English</button></nav>
 <div class="hero">
 <h1 data-t="h1">Battle royale <span>sur l'île</span></h1>
@@ -105,6 +110,7 @@ footer{background:var(--deep);color:#dbe6ee}footer .in{display:grid;gap:18px}foo
 <h2 data-t="h9">Un bogue ?</h2>
 <p data-t="p8">Dans le jeu : Options, « Signaler un bogue ». Décrivez ce qui s'est passé, relisez le rapport, puis « Envoyer ». Il ne contient ni votre nom ni votre adresse Internet, et rien ne part sans vous.</p>
 <p data-t="p9" class="note">Version d'essai : le jeu change souvent et garde un nom provisoire. Les photos montrent les graphismes de la prochaine version.</p>
+<img class="mark" src="img/logo.svg" width="934" height="300" alt="Brume Nordique" loading="lazy">
 <p class="note">© 2026 Brume Nordique</p>
 </div></footer>
 <script>

@@ -1,12 +1,12 @@
 {
-	"notes": "Nouvelles armes, pouvoirs, boss plus coriaces, personnage à votre goût et graphismes refaits.",
+	"notes": "Nouveaux boss, vingt races de bêtes, villes et animaux refaits, grand saut pour tous et vidéo d'intro.",
 	"packages": {
 		"Windows": {
 			"file": "BattleRoyale.exe",
-			"sha256": "4e56565722010847ad62b70e40986e2e6e777e9162fbc0d6470dc4ac87146903",
-			"size": 79732427,
+			"sha256": "85dae880e40a6c09c4f8795b366d44a4c476a38399866d34a7f875bbd3c9ed96",
+			"size": 82941048,
 			"url": "https://brume-nordique.github.io/BattleRoyale-Windows.zip"
 		}
 	},
-	"version": "0.5.0"
+	"version": "0.6.0"
 }

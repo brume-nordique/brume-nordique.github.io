@@ -1,12 +1,12 @@
 {
-	"notes": "Nouveaux boss, vingt races de bêtes, villes et animaux refaits, grand saut pour tous et vidéo d'intro.",
+	"notes": "Navire d'attente, habitants, villages côtiers, écuries, deux nouveaux trolls et combats plus parlants.",
 	"packages": {
 		"Windows": {
 			"file": "BattleRoyale.exe",
-			"sha256": "85dae880e40a6c09c4f8795b366d44a4c476a38399866d34a7f875bbd3c9ed96",
-			"size": 82941048,
-			"url": "https://brume-nordique.github.io/BattleRoyale-Windows.zip"
+			"sha256": "4f2a1c3005dafa1cd5c1984a7f74c9314c53bedd1c63ad7f932e13c86b70dd7a",
+			"size": 110081012,
+			"url": "https://github.com/brume-nordique/brume-nordique.github.io/releases/download/v0.7.0/BattleRoyale-Windows.zip"
 		}
 	},
-	"version": "0.6.0"
+	"version": "0.7.0"
 }

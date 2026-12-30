@@ -1,12 +1,12 @@
 {
-	"notes": "Navire d'attente, habitants, villages côtiers, écuries, deux nouveaux trolls et combats plus parlants.",
+	"notes": "Monde rebâti, personnage à composer, niveaux d'adversaires, grottes plus dangereuses et convoi à conduire.",
 	"packages": {
 		"Windows": {
 			"file": "BattleRoyale.exe",
-			"sha256": "4f2a1c3005dafa1cd5c1984a7f74c9314c53bedd1c63ad7f932e13c86b70dd7a",
-			"size": 110081012,
-			"url": "https://github.com/brume-nordique/brume-nordique.github.io/releases/download/v0.7.0/BattleRoyale-Windows.zip"
+			"sha256": "bdcaa739eba70b3f917cd70c4104a10ed15641136dbede8c86453ea5e4066b20",
+			"size": 202247848,
+			"url": "https://github.com/brume-nordique/brume-nordique.github.io/releases/download/v0.8.1/BattleRoyale-Windows-maj.zip"
 		}
 	},
-	"version": "0.7.0"
+	"version": "0.8.1"
 }

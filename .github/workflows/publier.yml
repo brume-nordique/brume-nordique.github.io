@@ -20,7 +20,7 @@ jobs:
           set -eu
           v="v$(cat version.txt)"
           if ! gh release view "$v" > /dev/null 2>&1; then
-            for z in Windows Mac-Apple Mac-Intel Linux; do cat morceaux/BattleRoyale-$z.zip.* > BattleRoyale-$z.zip; done
+            for z in $(cut -c67- empreintes.txt); do cat morceaux/$z.? > $z; done
             sha256sum -c empreintes.txt
             gh release create "$v" --draft --target main --title "Version $(cat version.txt)" --notes-file notes.md BattleRoyale-*.zip
           fi

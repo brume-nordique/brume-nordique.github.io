@@ -1,1 +1,1 @@
-Battle royale sur l'île, version 0.9.1. Prenez le fichier de votre système sur https://brume-nordique.github.io/ : la page dit aussi quoi faire au premier lancement. « Windows-maj » sert seulement à la mise à jour automatique.
+Battle royale sur l'île, version 0.9.2. Prenez le fichier de votre système sur https://brume-nordique.github.io/ : la page dit aussi quoi faire au premier lancement. « Windows-maj » sert seulement à la mise à jour automatique.

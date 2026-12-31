@@ -1,12 +1,12 @@
 {
-	"notes": "Plein écran (F11), lieux et grottes refaits, passerelles des marais, végétation et murs corrigés.",
+	"notes": "Décor stable de loin, sauts plus justes, neige continue, embouchures et cloche du château.",
 	"packages": {
 		"Windows": {
 			"file": "BattleRoyale.exe",
-			"sha256": "b70a6214cd6f4a3d4abde441d9d7772d815c07e48adf03d3d378b6386e77d176",
-			"size": 226860213,
-			"url": "https://github.com/brume-nordique/brume-nordique.github.io/releases/download/v0.9.1/BattleRoyale-Windows-maj.zip"
+			"sha256": "f8bad0dc34732b071c81b48dc47c70c1713cf1eb4ba1ad4f9faed3a2f098be33",
+			"size": 227157841,
+			"url": "https://github.com/brume-nordique/brume-nordique.github.io/releases/download/v0.9.2/BattleRoyale-Windows-maj.zip"
 		}
 	},
-	"version": "0.9.1"
+	"version": "0.9.2"
 }

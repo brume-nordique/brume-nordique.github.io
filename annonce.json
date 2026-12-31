@@ -1,12 +1,12 @@
 {
-	"notes": "Monde rebâti, personnage à composer, niveaux d'adversaires, grottes plus dangereuses et convoi à conduire.",
+	"notes": "Plein écran (F11), lieux et grottes refaits, passerelles des marais, végétation et murs corrigés.",
 	"packages": {
 		"Windows": {
 			"file": "BattleRoyale.exe",
-			"sha256": "bdcaa739eba70b3f917cd70c4104a10ed15641136dbede8c86453ea5e4066b20",
-			"size": 202247848,
-			"url": "https://github.com/brume-nordique/brume-nordique.github.io/releases/download/v0.8.1/BattleRoyale-Windows-maj.zip"
+			"sha256": "b70a6214cd6f4a3d4abde441d9d7772d815c07e48adf03d3d378b6386e77d176",
+			"size": 226860213,
+			"url": "https://github.com/brume-nordique/brume-nordique.github.io/releases/download/v0.9.1/BattleRoyale-Windows-maj.zip"
 		}
 	},
-	"version": "0.8.1"
+	"version": "0.9.1"
 }

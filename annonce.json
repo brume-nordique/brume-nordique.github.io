@@ -1,12 +1,12 @@
 {
-	"notes": "Décor stable de loin, sauts plus justes, neige continue, embouchures et cloche du château.",
+	"notes": "Moins de décalage en ligne, arc plus vif, sensibilité de la souris, décor détaillé de plus loin.",
 	"packages": {
 		"Windows": {
 			"file": "BattleRoyale.exe",
-			"sha256": "f8bad0dc34732b071c81b48dc47c70c1713cf1eb4ba1ad4f9faed3a2f098be33",
-			"size": 227157841,
-			"url": "https://github.com/brume-nordique/brume-nordique.github.io/releases/download/v0.9.2/BattleRoyale-Windows-maj.zip"
+			"sha256": "b3e64930f53159352a8c65f7566eb1ce9c7eb628805b8bad33199014c7af5670",
+			"size": 227196888,
+			"url": "https://github.com/brume-nordique/brume-nordique.github.io/releases/download/v0.9.3/BattleRoyale-Windows-maj.zip"
 		}
 	},
-	"version": "0.9.2"
+	"version": "0.9.3"
 }

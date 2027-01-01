@@ -1,12 +1,12 @@
 {
-	"notes": "Moins de décalage en ligne, arc plus vif, sensibilité de la souris, décor détaillé de plus loin.",
+	"notes": "Connexion plus solide, et un bouton pour signaler un problème de connexion.",
 	"packages": {
 		"Windows": {
 			"file": "BattleRoyale.exe",
-			"sha256": "b3e64930f53159352a8c65f7566eb1ce9c7eb628805b8bad33199014c7af5670",
-			"size": 227196888,
-			"url": "https://github.com/brume-nordique/brume-nordique.github.io/releases/download/v0.9.3/BattleRoyale-Windows-maj.zip"
+			"sha256": "f226579b253e4a2c400c6a3c94ccef1a63aefeaa8ca6be83223f572149390514",
+			"size": 227214820,
+			"url": "https://github.com/brume-nordique/brume-nordique.github.io/releases/download/v0.9.4/BattleRoyale-Windows-maj.zip"
 		}
 	},
-	"version": "0.9.3"
+	"version": "0.9.4"
 }

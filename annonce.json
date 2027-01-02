@@ -1,12 +1,12 @@
 {
-	"notes": "Connexion plus solide, et un bouton pour signaler un problème de connexion.",
+	"notes": "Une image plus fluide : fini les arrêts au premier lancement, sous l'averse et devant les boss.",
 	"packages": {
 		"Windows": {
 			"file": "BattleRoyale.exe",
-			"sha256": "f226579b253e4a2c400c6a3c94ccef1a63aefeaa8ca6be83223f572149390514",
-			"size": 227214820,
-			"url": "https://github.com/brume-nordique/brume-nordique.github.io/releases/download/v0.9.4/BattleRoyale-Windows-maj.zip"
+			"sha256": "777f7b90670a21144ab2f3c411af5e8dfd3ca8f260f1ed84768d38457e1a4a2d",
+			"size": 227219931,
+			"url": "https://github.com/brume-nordique/brume-nordique.github.io/releases/download/v0.9.5/BattleRoyale-Windows-maj.zip"
 		}
 	},
-	"version": "0.9.4"
+	"version": "0.9.5"
 }

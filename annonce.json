@@ -1,12 +1,12 @@
 {
-	"notes": "Une image plus fluide : fini les arrêts au premier lancement, sous l'averse et devant les boss.",
+	"notes": "Jouer entre amis plus simplement, nouvelle page de chargement, chevaux plus maniables et butin plus facile à ramasser.",
 	"packages": {
 		"Windows": {
 			"file": "BattleRoyale.exe",
-			"sha256": "777f7b90670a21144ab2f3c411af5e8dfd3ca8f260f1ed84768d38457e1a4a2d",
-			"size": 227219931,
-			"url": "https://github.com/brume-nordique/brume-nordique.github.io/releases/download/v0.9.5/BattleRoyale-Windows-maj.zip"
+			"sha256": "82e7f907f320dec6f47e394eae2bf3a8b6b6e81432357cdc54842d764c8cdbf7",
+			"size": 227999372,
+			"url": "https://github.com/brume-nordique/brume-nordique.github.io/releases/download/v0.9.6/BattleRoyale-Windows-maj.zip"
 		}
 	},
-	"version": "0.9.5"
+	"version": "0.9.6"
 }
